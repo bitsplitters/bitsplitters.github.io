@@ -27,6 +27,8 @@ già responsive e accoglie più card senza modifiche al CSS.
 
 ## Deploy
 
-Push su `main` → GitHub Pages pubblica in automatico. DNS su Cloudflare: record per l'apex
+Push su `production` → GitHub Pages pubblica in automatico (Settings → Pages → Branch: `production`, cartella
+`/`). Si lavora su `develop`; il rilascio si unisce a `production`
+(`team-tasks-manager/docs/how-to/rilasciare-una-versione.md`). DNS su Cloudflare: record per l'apex
 verso GitHub Pages in modalità **DNS only** (grey cloud), altrimenti GitHub non emette il
 certificato TLS per il dominio `.app`.
