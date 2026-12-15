@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- La pagina è solo scura: il browser lo sa prima del CSS, così la pagina ancora vuota, le barre di scorrimento e i
+     controlli sono scuri (guida «dark-mode» di Modern Web Guidance). -->
+<meta name="color-scheme" content="dark" />
 <title>bitsplitters — focused tools for teams</title>
 <meta name="description" content="bitsplitters builds small, focused tools for teams. Meet Team Tasks Manager, the Discord bot that turns coordination into shared, trackable checklists." />
 <link rel="canonical" href="https://bitsplitters.app/" />
@@ -25,6 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <style>
   :root {
+    color-scheme: dark;
     --ink: #0A0E16;
     --surface: #121826;
     --surface-2: #161E2E;
@@ -320,7 +324,7 @@
             </div>
             <h3>Team Tasks Manager</h3>
             <p>A Discord bot that turns team coordination into shared, trackable checklists — tasks, reminders and roles, right where your team already talks.</p>
-            <a class="docs-link" id="docs-link" href="#">Documentation <span class="arrow">&rarr;</span></a>
+            <a class="docs-link" href="https://tasks.bitsplitters.app/">Documentation <span class="arrow">&rarr;</span></a>
           </article>
         </div>
       </section>
@@ -336,27 +340,6 @@
     </div>
   </footer>
 
-  <script>
-    /* ---------------------------------------------------------------
-       DOCS URL — indirizzo definitivo del sito di documentazione di
-       Team Tasks Manager. Se torna "#", il link "Documentation"
-       mostra "coming soon".
-       --------------------------------------------------------------- */
-    const DOCS_URL = "https://tasks.bitsplitters.app";
-
-    (function () {
-      var link = document.getElementById("docs-link");
-      if (DOCS_URL && DOCS_URL !== "#") {
-        link.href = DOCS_URL;
-      } else {
-        link.setAttribute("aria-disabled", "true");
-        link.style.opacity = ".55";
-        link.style.cursor = "not-allowed";
-        link.innerHTML = 'Documentation · <span style="font-family:var(--sans);text-transform:none">coming soon</span>';
-        link.addEventListener("click", function (e) { e.preventDefault(); });
-      }
-    })();
-  </script>
   <!-- Il contatore delle visite (Cloudflare Web Analytics, F6 del piano marketing): senza cookie e senza
        niente salvato nel browser, come dice l'informativa (https://tasks.bitsplitters.app/privacy/).
        Il sito di Web Analytics è uno solo, bitsplitters.app, e vale per tutti i sottodomini: lo stesso
